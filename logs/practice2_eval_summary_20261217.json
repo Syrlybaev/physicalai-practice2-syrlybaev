@@ -1,0 +1,62 @@
+[
+  {
+    "label": "baseline_full",
+    "checkpoint": "logs/my_first_run/model_1000.pt",
+    "episodes": 10,
+    "seed_start": 42,
+    "seed_end": 51,
+    "grasps": 10,
+    "successes": 9,
+    "sr_pct": 90.0,
+    "eval_mean_reward": 1386.36,
+    "mean_final_distance_m": 0.0197
+  },
+  {
+    "label": "baseline_30",
+    "checkpoint": "logs/lr2_gb4_control_seeded_20261208/model_29.pt",
+    "episodes": 10,
+    "seed_start": 42,
+    "seed_end": 51,
+    "grasps": 0,
+    "successes": 0,
+    "sr_pct": 0.0,
+    "eval_mean_reward": 398.12,
+    "mean_final_distance_m": 0.3799
+  },
+  {
+    "label": "qpos_strong",
+    "checkpoint": "logs/lr2_qpos_strong_20261217/model_29.pt",
+    "episodes": 10,
+    "seed_start": 42,
+    "seed_end": 51,
+    "grasps": 0,
+    "successes": 0,
+    "sr_pct": 0.0,
+    "eval_mean_reward": 136.53,
+    "mean_final_distance_m": 0.368
+  },
+  {
+    "label": "box_target_strong",
+    "checkpoint": "logs/lr2_box_target_strong_20261217/model_29.pt",
+    "episodes": 10,
+    "seed_start": 42,
+    "seed_end": 51,
+    "grasps": 0,
+    "successes": 0,
+    "sr_pct": 0.0,
+    "eval_mean_reward": 350.86,
+    "mean_final_distance_m": 0.3911
+  },
+  {
+    "label": "gripper_box_reduced",
+    "checkpoint": "logs/lr2_gb2_reduced_seeded_20261208/model_29.pt",
+    "episodes": 10,
+    "seed_start": 42,
+    "seed_end": 51,
+    "grasps": 0,
+    "successes": 0,
+    "sr_pct": 0.0,
+    "eval_mean_reward": 390.54,
+    "mean_final_distance_m": 0.3952
+  }
+]
